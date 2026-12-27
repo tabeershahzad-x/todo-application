@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Daily Tasks</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><h1>My Daily Tasks</h1><p>Organize and track your daily tasks</p></header>
+<main>
+<section class="card">
+<h2>Add New Task</h2>
+<form>
+<input type="text" placeholder="Task title">
+<input type="date">
+<select><option>Low</option><option>Medium</option><option>High</option></select>
+<button type="submit">Add Task</button>
+</form>
+</section>
+<section class="card">
+<div class="filters"><button class="active">All</button><button>Active</button><button>Completed</button></div>
+<ul class="tasks">
+<li><input type="checkbox"><span>Complete HTML assignment</span><span class="badge high">High</span><span>02 Jan 2027</span><button>Edit</button><button>Delete</button></li>
+<li><input type="checkbox"><span>Revise CSS flexbox</span><span class="badge medium">Medium</span><span>03 Jan 2027</span><button>Edit</button><button>Delete</button></li>
+<li><input type="checkbox" checked><span class="done">Watch Git tutorial</span><span class="badge low">Low</span><span>01 Jan 2027</span><button>Edit</button><button>Delete</button></li>
+<li><input type="checkbox"><span>Prepare class notes</span><span class="badge medium">Medium</span><span>04 Jan 2027</span><button>Edit</button><button>Delete</button></li>
+<li><input type="checkbox" checked><span class="done">Submit exercise file</span><span class="badge high">High</span><span>02 Jan 2027</span><button>Edit</button><button>Delete</button></li>
+</ul>
+</section>
+</main>
+<footer><p>My Daily Tasks - DigiSkills Full Stack Development Exercise</p></footer>
+</body>
+</html>
